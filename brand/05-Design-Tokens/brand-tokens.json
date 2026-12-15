@@ -1,0 +1,134 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "brand": {
+    "name": "SKEIN",
+    "tagline": "Follow the thread.",
+    "descriptor": "Adaptive Financial Crime Intelligence",
+    "parent": "Team FORGE",
+    "version": "1.0.0"
+  },
+  "color": {
+    "brand": {
+      "midnightNavy": {
+        "value": "#0F172A",
+        "type": "color",
+        "description": "Primary brand dark surface, wordmark, and high-contrast ink"
+      },
+      "electricTeal": {
+        "value": "#14B8A6",
+        "type": "color",
+        "description": "Primary intelligence accent, active network nodes, and tagline highlight"
+      },
+      "deepSlate": {
+        "value": "#1E293B",
+        "type": "color",
+        "description": "Secondary dark surface, elevated cards, and dark-mode borders"
+      },
+      "steelGrey": {
+        "value": "#64748B",
+        "type": "color",
+        "description": "Muted metadata, secondary labels, and subtle divider strokes"
+      },
+      "iceWhite": {
+        "value": "#F8FAFC",
+        "type": "color",
+        "description": "Light-mode canvas surface and subtle section backgrounds"
+      },
+      "pureWhite": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Primary light background and dark-mode wordmark/ribbon fill"
+      }
+    },
+    "semantic": {
+      "bgPrimaryLight": {
+        "value": "#FFFFFF",
+        "type": "color"
+      },
+      "bgSecondaryLight": {
+        "value": "#F8FAFC",
+        "type": "color"
+      },
+      "bgPrimaryDark": {
+        "value": "#0F172A",
+        "type": "color"
+      },
+      "bgSecondaryDark": {
+        "value": "#1E293B",
+        "type": "color"
+      },
+      "textPrimaryLight": {
+        "value": "#0F172A",
+        "type": "color"
+      },
+      "textPrimaryDark": {
+        "value": "#FFFFFF",
+        "type": "color"
+      },
+      "textMuted": {
+        "value": "#64748B",
+        "type": "color"
+      },
+      "accentPrimary": {
+        "value": "#14B8A6",
+        "type": "color"
+      },
+      "borderSubtleLight": {
+        "value": "#E2E8F0",
+        "type": "color"
+      },
+      "borderSubtleDark": {
+        "value": "#334155",
+        "type": "color"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": {
+        "value": "'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif",
+        "type": "fontFamily"
+      },
+      "sans": {
+        "value": "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
+        "type": "fontFamily"
+      },
+      "mono": {
+        "value": "'JetBrains Mono', ui-monospace, SFMono-Regular, monospace",
+        "type": "fontFamily"
+      }
+    },
+    "fontWeight": {
+      "regular": {
+        "value": 400,
+        "type": "fontWeight"
+      },
+      "medium": {
+        "value": 500,
+        "type": "fontWeight"
+      },
+      "semibold": {
+        "value": 600,
+        "type": "fontWeight"
+      },
+      "bold": {
+        "value": 700,
+        "type": "fontWeight"
+      }
+    },
+    "letterSpacing": {
+      "wordmark": {
+        "value": "0.04em",
+        "type": "dimension"
+      },
+      "eyebrow": {
+        "value": "0.14em",
+        "type": "dimension"
+      },
+      "tight": {
+        "value": "-0.02em",
+        "type": "dimension"
+      }
+    }
+  }
+}
