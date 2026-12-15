@@ -1,7 +1,12 @@
 # SKEIN — Development Environment
 
 Team FORGE | WCE Hackathon 2027
-Related issue: #4
+
+Related issue: [#4](https://github.com/AtharvaVavhal/skein/issues/4)
+
+Foundation checkpoint: `v0.1.0-foundation`. See the
+[project status](project-status.md) for dated evidence and unresolved discrepancies.
+Setup commands below require task authorization; prefer existing environments.
 
 ## Runtime Requirements
 
@@ -54,37 +59,42 @@ From the repository root:
 - Pure White: #FFFFFF
 
 Typography:
+
 - Space Grotesk
 - Inter
 - JetBrains Mono
 
 Fonts are bundled locally.
-Brand tokens are maintained in brand/05-Design-Tokens/.
+Brand tokens are maintained in `brand/05-Design-Tokens/`.
 
-##erification
+## Verification
 
-- Python dependency checks passed.
-- Logistic regression smoke test passed.
-- XGBoost smoke test passed.
-- SQLite smoke test passed.
-- FastAPI smoke test passed.
-- Frontend lint and production build passed.
-- Light and dark theme rendering verified.
-- Theme switching verified.
-- Browser console verification pending.
+Run the validation commands above and `python -m pip check` in the active Python
+virtual environment. Report the actual results and distinguish dependency checks,
+builds, model smoke tests and browser checks. Historical verification claims and
+remaining browser checks are recorded in [project status](project-status.md).
+No backend or ML correctness claim follows from a successful dependency check.
+
+Generated build directories remain ignored unless explicitly approved for demo
+packaging. `npm run build` writes `frontend/dist/`; use
+`npm run build -- --outDir <temporary-directory>` when preserving an existing local
+build, then remove only temporary output created by the current task.
 
 ## Development Workflow
 
-- main is the primary development branch.
-- Feature branches are optional.
-- Python dependencies are locked in requirements.txt.
-- Frontend dependencies are locked in package-lock.json.
+- `main` is the primary development branch.
+- Short-lived feature, fix and documentation branches are optional.
+- Work on one issue at a time. Commits and pushes require explicit human approval.
+- GitHub issue and project mutations require task authorization.
+- Python dependencies are pinned in `requirements.txt`.
+- Frontend dependencies are locked in `frontend/package-lock.json`.
 - Secrets, datasets and local databases must not be committed.
 
 ## Current Limitations
 
-The frontend is an environment smoke-test application,
-not the actual financial intelligence dashboard.
+See [project status](project-status.md) for the observed implementation state,
+missing test coverage and unresolved discrepancies.
 
 Competition eligibility and pre-event development
-permissions require organizer confirmation.
+permissions require written organizer confirmation before competition feature
+implementation. Human approval does not replace this gate.

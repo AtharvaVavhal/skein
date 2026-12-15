@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="brand/03-GitHub/github-readme-banner.png" alt="SKEIN" width="100%">
 </p>
@@ -35,7 +34,7 @@ and human feedback into a unified analytical workflow.
 ## Core Capabilities
 
 | Capability | Description |
-|---|---|
+| --- | --- |
 | DETECT | Identify suspicious financial transactions |
 | CONNECT | Discover relationships between financial entities |
 | INVESTIGATE | Explore alerts, evidence and transaction timelines |
@@ -113,21 +112,30 @@ skein/
 - [ ] Testing and evaluation
 - [ ] Final demonstration
 
-## Branching Strategy
+## Development Workflow
 
-- `main` — Stable, demo-ready releases
-- `develop` — Integration branch
-- `feature/*` — Feature development
-- `fix/*` — Bug fixes
-- `docs/*` — Documentation updates
+- `main` is the primary development branch.
+- Short-lived `feature/*`, `fix/*` and `docs/*` branches are optional.
+- Work on one issue at a time and preserve existing user changes.
+- Commits and pushes require explicit human approval of the reviewed changes.
+- Use pull requests when the authorized task calls for them.
 
-All feature changes should be reviewed through pull requests.
+See [AGENTS.md](AGENTS.md) for repository instructions and the
+[development environment guide](docs/technical/development-environment.md) for setup.
+The foundation checkpoint is `v0.1.0-foundation`.
+Generated build directories remain ignored unless explicitly approved for demo
+packaging; dependency directories, datasets, databases and model artifacts must
+not be committed.
 
 ## Responsible Development
 
 SKEIN is intended for academic research and demonstration.
 Only appropriately licensed public or synthetic financial
 datasets should be used.
+
+Competition feature implementation requires written organizer confirmation of
+team eligibility and permitted pre-event development. Human approval does not
+replace this organizer gate.
 
 Model predictions are investigative signals, not definitive
 determinations of criminal activity.
@@ -140,7 +148,9 @@ project.
 ## Project Status
 
 Repository infrastructure and branding are initialized.
-Implementation, dataset validation, and evaluation are pending.
+Product implementation, dataset validation and evaluation are pending.
+See the [dated project status](docs/technical/project-status.md) for checkpoint
+details, verification evidence and unresolved blockers.
 
 ---
 
