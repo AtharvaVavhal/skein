@@ -1,0 +1,42 @@
+/* ==========================================================================
+   SKEIN Brand Design Tokens v1.0
+   Adaptive Financial Crime Intelligence | A Team FORGE Product
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --skein-midnight-navy: #0F172A;
+  --skein-electric-teal: #14B8A6;
+  --skein-deep-slate: #1E293B;
+  --skein-steel-grey: #64748B;
+  --skein-ice-white: #F8FAFC;
+  --skein-pure-white: #FFFFFF;
+
+  /* Semantic Surfaces & Text (Light Default) */
+  --skein-bg-primary: var(--skein-pure-white);
+  --skein-bg-secondary: var(--skein-ice-white);
+  --skein-text-primary: var(--skein-midnight-navy);
+  --skein-text-muted: var(--skein-steel-grey);
+  --skein-accent: var(--skein-electric-teal);
+  --skein-border: #E2E8F0;
+
+  /* Typography */
+  --skein-font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --skein-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --skein-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Spacing */
+  --skein-radius-sm: 4px;
+  --skein-radius-md: 8px;
+  --skein-radius-lg: 12px;
+}
+
+[data-theme="dark"],
+.dark {
+  --skein-bg-primary: var(--skein-midnight-navy);
+  --skein-bg-secondary: var(--skein-deep-slate);
+  --skein-text-primary: var(--skein-pure-white);
+  --skein-text-muted: #94A3B8;
+  --skein-accent: var(--skein-electric-teal);
+  --skein-border: #334155;
+}
